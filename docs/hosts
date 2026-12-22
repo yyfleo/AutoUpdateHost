@@ -1,16 +1,16 @@
-# Updated On Mon Dec 21 03:05:10 2026 (UTC)
+# Updated On Tue Dec 22 04:50:34 2026 (UTC)
 # By yyfleo.
 127.0.0.1 localhost
 ::1 ip6-localhost
-172.253.62.113 google.com
+142.251.163.139 google.com
 162.159.140.229 twitter.com
-57.144.230.1 facebook.com
-142.251.156.4 youtube.com
+57.144.74.1 facebook.com
+142.251.152.4 youtube.com
 185.199.110.133 raw.githubusercontent.com
-57.145.2.34 instagram.com
-210.140.139.155 pixiv.net
+57.144.230.34 instagram.com
+210.140.139.161 pixiv.net
 149.154.167.99 telegram.org
-23.56.212.202 steamcommunity.com
+23.34.124.241 steamcommunity.com
 76.76.21.21 logmein.com
-18.160.46.74 config.getsync.com
-13.226.238.78 config.resilio.com
+18.160.46.19 config.getsync.com
+13.226.238.98 config.resilio.com
